@@ -1,0 +1,22 @@
+# 本仓库默认只跟踪说明、校验程序和测试
+*
+!*/
+!/.gitignore
+!/LICENSE
+!/AGENTS.md
+!/README.md
+!/SECURITY.md
+!/SOURCES.md
+!/models/*/*.md
+!/stacks/*.md
+!/common/*.py
+!/common/*.md
+!/tests/*.py
+__pycache__/
+.venv/
+**/local_mac/
+**/vendor/
+**/private/
+**/.cache/
+
+!/common/env.sh
